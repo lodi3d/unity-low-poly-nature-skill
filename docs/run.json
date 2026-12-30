@@ -1,0 +1,37 @@
+{
+  "generation_prompt": "A single cohesive cluster of three angular slate boulders with a broad flat stable base and an asymmetrical sloping peak, moss in olive and sage green patches only on the top faces, warm gray and indigo shadow stone, a few chunky tiny chips at the foot, faceted low poly stylized environment game prop, no grass blades, no soil disk, no ground plane.",
+  "tasks": [
+    {
+      "task_type": "text_to_model",
+      "model_version": "v3.5-20261108",
+      "status": "success",
+      "create_time": "2026-12-30T19:06:19.928Z",
+      "finish_time": "2026-12-30T19:08:22.623Z",
+      "family": "hd",
+      "texture": true,
+      "texture_quality": "standard",
+      "pbr": true,
+      "face_limit": 18000
+    },
+    {
+      "task_type": "remesh_model",
+      "model_version": "P-v4.0-20261209",
+      "status": "success",
+      "create_time": "2026-12-30T19:08:53.799Z",
+      "finish_time": "2026-12-30T19:09:41.71Z",
+      "quad": false,
+      "do_bake": true,
+      "face_limit": 2400
+    },
+    {
+      "task_type": "remesh_model",
+      "model_version": "P-v4.0-20261209",
+      "status": "success",
+      "create_time": "2026-12-30T19:09:55.306Z",
+      "finish_time": "2026-12-30T19:10:09.34Z",
+      "quad": false,
+      "do_bake": true,
+      "face_limit": 1500
+    }
+  ]
+}
